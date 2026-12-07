@@ -1,4 +1,4 @@
-# FramePulse 帧脉
+﻿# FramePulse 帧脉
 
 轻量、纯文字、无背景的 Windows 性能监控悬浮窗，类似游戏加加 / 微星小飞机。
 
@@ -47,3 +47,4 @@ CPU 温度通过 Windows PDH 的 ACPI 热区读取，带 `~` 表示近似值；�
 
 FramePulse 源代码与文档：MIT，见 `LICENSE`。
 第三方组件：见 `THIRD_PARTY_NOTICES.md` 与 `docs/` 中的许可证文件。
+
