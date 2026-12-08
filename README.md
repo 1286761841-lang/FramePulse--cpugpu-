@@ -8,10 +8,15 @@
 
 ## 下载
 
-[FramePulse-1.0.zip](FramePulse-1.0.zip)（约 21 MB，含 Python/Tk/Pillow/PresentMon，无需安装 Python）
+[FramePulse-1.0.zip](FramePulse-1.0.zip)（约 18 MB，含 Python/Tk/Pillow/PresentMon，无需安装 Python）
 
-SHA256：`4BB025640C56B6BF9C805D80E3BDBEC2593E137762D0EDECD873B458D4510E9C`
+SHA256：`76C3A40801E07876157CD0754DB7CEF6D2314391F982344C8CB18FBAADCCADE0`
 
+
+## 1.0 笔记本修复
+
+- NVML 数据丢失后每 5 秒自动重新初始化，游戏崩溃/TDR 后无需重启软件。
+- CPU 温度：PDH 不可用时后台尝试 ACPI WMI，再尝试 LHM/OHM WMI。
 ## 功能
 
 - CPU / GPU 使用率、频率、温度、功耗、内存、显存、磁盘、网络
@@ -47,4 +52,5 @@ CPU 温度通过 Windows PDH 的 ACPI 热区读取，带 `~` 表示近似值；�
 
 FramePulse 源代码与文档：MIT，见 `LICENSE`。
 第三方组件：见 `THIRD_PARTY_NOTICES.md` 与 `docs/` 中的许可证文件。
+
 
