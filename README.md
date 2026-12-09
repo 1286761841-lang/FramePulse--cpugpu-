@@ -8,10 +8,14 @@
 
 ## 下载
 
-[FramePulse-1.0.zip](FramePulse-1.0.zip)（约 21 MB，含 Python/Tk/Pillow/PresentMon，无需安装 Python）
+[FramePulse-1.0.zip](FramePulse-1.0.zip)（约 21 MB，含 Python/Tk/Pillow/PresentMon，无需安装 Python；内置自动更新）
 
-SHA256：`BD8F23A66C599D097C8B4FE9F2FA2A82063557C093942893B7A6DE663CB555B0`
+SHA256：`DFDF102B05A78F5072D034CBF8D44C328255E5B548F733BEE2514D56C70B769B`
 
+
+## 自动更新
+
+启动后读取仓库根目录的 `version.json`；发现新版本后询问，确认后下载、SHA256 校验、退出替换并自动重启。GitHub Release 由 tag 触发的 Actions 自动生成。
 
 ## 1.0 笔记本修复
 
@@ -52,6 +56,8 @@ CPU 温度通过 Windows PDH 的 ACPI 热区读取，带 `~` 表示近似值；�
 
 FramePulse 源代码与文档：MIT，见 `LICENSE`。
 第三方组件：见 `THIRD_PARTY_NOTICES.md` 与 `docs/` 中的许可证文件。
+
+
 
 
 

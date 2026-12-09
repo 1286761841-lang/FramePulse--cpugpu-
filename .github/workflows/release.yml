@@ -1,0 +1,32 @@
+name: FramePulse Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Create or update release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: FramePulse-1.0.zip
+          name: FramePulse ${{ github.ref_name }}
+          generate_release_notes: true
+          body: |
+            FramePulse 帧脉 ${{ github.ref_name }}
+
+            - GPU 掉线自动重连（游戏崩溃/TDR 后无需重启软件）
+            - CPU 温度增加 ACPI / LHM WMI 兜底
+            - 设置界面适配不同分辨率
+            - 内置一键自动更新
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
